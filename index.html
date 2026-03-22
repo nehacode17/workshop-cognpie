@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coming Soon | CogniPie AI Workshop</title>
+  <meta name="description" content="CogniPie's next AI technical workshop is going live on 25th April 2026. Register your interest and be the first to know." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-logo">CogniPie</span>
+        <span class="brand-sep">|</span>
+        <span class="brand-sub">AI Studio</span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#instructors">Instructors</a></li>
+        <li><a href="#workshop">Workshop</a></li>
+        <li><a href="#past-events">Past Events</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#ambassador">Ambassador</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <a href="#hero" class="nav-cta" id="navCta">Register Interest</a>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#instructors">Instructors</a>
+      <a href="#workshop">Workshop</a>
+      <a href="#past-events">Past Events</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#ambassador">Ambassador</a>
+      <a href="#hero" class="mobile-cta">Register Interest</a>
+    </div>
+  </nav>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker-track">
+      <span>⚡ Coming Soon &nbsp;·&nbsp;</span>
+      <span>🚀 AI Workshop &nbsp;·&nbsp;</span>
+      <span>📅 25th April 2026 &nbsp;·&nbsp;</span>
+      <span>🤖 AI Studio &nbsp;·&nbsp;</span>
+      <span>🧠 Hands-On Learning &nbsp;·&nbsp;</span>
+      <span>💡 Learn. Build. Earn. &nbsp;·&nbsp;</span>
+      <span>⚡ Coming Soon &nbsp;·&nbsp;</span>
+      <span>🚀 AI Workshop &nbsp;·&nbsp;</span>
+      <span>📅 5th April 2025 &nbsp;·&nbsp;</span>
+      <span>🤖 AI Studio &nbsp;·&nbsp;</span>
+      <span>🧠 Hands-On Learning &nbsp;·&nbsp;</span>
+      <span>💡 Learn. Build. Earn. &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <!-- Left -->
+      <div class="hero-left">
+        <div class="live-badge">
+          <span class="live-dot"></span>
+          Live Workshop &nbsp;·&nbsp; 25th April 2026 &nbsp;·&nbsp; Time TBA
+        </div>
+        <h1 class="hero-title">
+          The Workshop That Turns<br/>
+          <span class="accent">AI Skills Into</span> Real Income.
+        </h1>
+        <p class="hero-desc">
+          Details coming soon. Stay tuned for an immersive AI workshop experience curated by industry experts, going live on <strong>25th April 2026</strong>.
+        </p>
+        <ul class="hero-bullets">
+          <li>
+            <span class="bullet-icon">⚡</span>
+            <span><strong>Live 2-Hour Session</strong> — Fully interactive & hands-on</span>
+          </li>
+          <li>
+            <span class="bullet-icon">🤖</span>
+            <span><strong>AI Studio</strong> — Real tools, real projects</span>
+          </li>
+          <li>
+            <span class="bullet-icon">🎯</span>
+            <span><strong>Expert Mentors</strong> — Industry practitioners, not theorists</span>
+          </li>
+        </ul>
+      </div>
+      <!-- Right - Registration Card -->
+      <div class="hero-right">
+        <div class="reg-card">
+          <p class="reg-title">Your Seat Is Waiting</p>
+          <p class="reg-sub"><span class="seat-dot"></span> Limited seats &nbsp;·&nbsp; <strong>Coming Soon</strong></p>
+          <div class="countdown-box">
+            <p class="countdown-label-top">⏳ WORKSHOP STARTS IN</p>
+            <div class="countdown-grid">
+              <div class="cdown-block"><span class="cdown-num" id="cDays">00</span><span class="cdown-lbl">DAYS</span></div>
+              <span class="cdown-sep">:</span>
+              <div class="cdown-block"><span class="cdown-num" id="cHours">00</span><span class="cdown-lbl">HRS</span></div>
+              <span class="cdown-sep">:</span>
+              <div class="cdown-block"><span class="cdown-num" id="cMins">00</span><span class="cdown-lbl">MIN</span></div>
+              <span class="cdown-sep">:</span>
+              <div class="cdown-block"><span class="cdown-num" id="cSecs">00</span><span class="cdown-lbl">SEC</span></div>
+            </div>
+          </div>
+          <!-- Notify form inline -->
+          <form class="reg-form" id="regForm" onsubmit="handleRegister(event)">
+            <input id="regEmail" type="email" class="reg-input" placeholder="your@email.com" required />
+            <button type="submit" class="reg-btn" id="regBtn">Register Interest →</button>
+          </form>
+          <p class="reg-guarantee">🔒 No spam. No commitments. First access on 25th April 2026.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUCTORS -->
+  <section class="section light-section" id="instructors">
+    <div class="section-inner">
+      <div class="section-tag">The Minds Behind the Method</div>
+      <h2 class="section-title">Your Mentors</h2>
+      <p class="section-sub">Instructor lineup will be announced before 25th April 2026.</p>
+      <div class="mentors-grid">
+        <!-- Mentor 1 -->
+        <div class="mentor-card">
+          <div class="mentor-avatar-wrap">
+            <div class="mentor-avatar cs-avatar">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+          </div>
+          <div class="mentor-info">
+            <h3 class="mentor-name">Coming Soon</h3>
+            <p class="mentor-role">AI Industry Expert</p>
+            <div class="mentor-stats">
+              <div class="mstat"><span class="mstat-num">?+</span><span class="mstat-lbl">Years Exp</span></div>
+              <div class="mstat"><span class="mstat-num">?+</span><span class="mstat-lbl">Products Built</span></div>
+              <div class="mstat"><span class="mstat-num">?K+</span><span class="mstat-lbl">Students</span></div>
+            </div>
+            <p class="mentor-bio">Instructor details will be revealed closer to the launch date. Stay tuned for an incredible lineup of AI practitioners.</p>
+            <div class="mentor-tags">
+              <span class="mtag">AI / ML</span>
+              <span class="mtag">Coming Soon</span>
+              <span class="mtag">Industry Expert</span>
+            </div>
+          </div>
+        </div>
+        <!-- Mentor 2 -->
+        <div class="mentor-card">
+          <div class="mentor-avatar-wrap">
+            <div class="mentor-avatar cs-avatar">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            </div>
+          </div>
+          <div class="mentor-info">
+            <h3 class="mentor-name">Coming Soon</h3>
+            <p class="mentor-role">AI Director & Strategist</p>
+            <div class="mentor-stats">
+              <div class="mstat"><span class="mstat-num">?+</span><span class="mstat-lbl">Years Exp</span></div>
+              <div class="mstat"><span class="mstat-num">?+</span><span class="mstat-lbl">Startups Advised</span></div>
+              <div class="mstat"><span class="mstat-num">?+</span><span class="mstat-lbl">Live Projects</span></div>
+            </div>
+            <p class="mentor-bio">A second expert mentor will join the workshop. Their background spans cutting-edge AI domains including NLP, Computer Vision, and Agentic AI Systems.</p>
+            <div class="mentor-tags">
+              <span class="mtag">NLP</span>
+              <span class="mtag">Agentic AI</span>
+              <span class="mtag">Coming Soon</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MODULES -->
+  <section class="section dark-section" id="workshop">
+    <div class="section-inner">
+      <div class="section-tag light">Workshop Modules</div>
+      <h2 class="section-title white">2 Hours That Could <span class="accent">Change Everything</span></h2>
+      <p class="section-sub light">Full curriculum details coming on 25th April 2026. Every skill taught is directly hireable.</p>
+      <div class="modules-grid">
+        <div class="module-card"><span class="mod-emoji">🤖</span><h3>Agentic AI Frameworks</h3><p>Coming Soon</p></div>
+        <div class="module-card"><span class="mod-emoji">☁️</span><h3>AI Infrastructure Mastery</h3><p>Coming Soon</p></div>
+        <div class="module-card"><span class="mod-emoji">🧠</span><h3>NLP & Computer Vision</h3><p>Coming Soon</p></div>
+        <div class="module-card"><span class="mod-emoji">🚀</span><h3>Founder's Edge</h3><p>Coming Soon</p></div>
+        <div class="module-card"><span class="mod-emoji">🗺️</span><h3>Career Roadmap</h3><p>Coming Soon</p></div>
+        <div class="module-card"><span class="mod-emoji">💰</span><h3>Wealth Creation Blueprint</h3><p>Coming Soon</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AGENDA -->
+  <section class="section light-section" id="agenda">
+    <div class="section-inner">
+      <div class="section-tag">Workshop Agenda</div>
+      <h2 class="section-title">What Happens in <span class="accent">2 Hours</span></h2>
+      <p class="section-sub">The detailed session breakdown will be released soon.</p>
+      <div class="agenda-timeline">
+        <div class="agenda-item" data-num="01"><div class="agenda-content"><h4>Opening & Context Setting</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="02"><div class="agenda-content"><h4>Agentic AI & AI Studio</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="03"><div class="agenda-content"><h4>Live Demonstration</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="04"><div class="agenda-content"><h4>Industry Use Cases</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="05"><div class="agenda-content"><h4>Hands-On Build Session</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="06"><div class="agenda-content"><h4>Wealth Creation Blueprint</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="07"><div class="agenda-content"><h4>Career & Freelance Paths</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="08"><div class="agenda-content"><h4>Certificate & Next Steps</h4><p class="ago-sub">Coming Soon</p></div></div>
+        <div class="agenda-item" data-num="09"><div class="agenda-content"><h4>Live Q&A</h4><p class="ago-sub">Coming Soon</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAST EVENTS -->
+  <section class="section dark-section" id="past-events">
+    <div class="section-inner">
+      <div class="section-tag light">Our Previous Sessions</div>
+      <h2 class="section-title white">Past <span class="accent">Events</span></h2>
+      <p class="section-sub light">Our past workshop stats will be showcased here soon.</p>
+      <div class="events-scroll">
+        <div class="event-card cs-event" data-note="25 Apr 2026">
+          <div class="ev-icon">📅</div>
+          <div class="ev-info">
+            <h4>Workshop #1</h4>
+            <p>Coming Soon</p>
+            <div class="ev-stats"><span>?+ Attendees</span><span>? Hrs</span><span>⭐⭐⭐⭐⭐</span></div>
+          </div>
+        </div>
+        <div class="event-card cs-event" data-note="25 Apr 2026">
+          <div class="ev-icon">📅</div>
+          <div class="ev-info">
+            <h4>Workshop #2</h4>
+            <p>Coming Soon</p>
+            <div class="ev-stats"><span>?+ Attendees</span><span>? Hrs</span><span>⭐⭐⭐⭐⭐</span></div>
+          </div>
+        </div>
+        <div class="event-card cs-event" data-note="25 Apr 2026">
+          <div class="ev-icon">📅</div>
+          <div class="ev-info">
+            <h4>Workshop #3</h4>
+            <p>Coming Soon</p>
+            <div class="ev-stats"><span>?+ Attendees</span><span>? Hrs</span><span>⭐⭐⭐⭐⭐</span></div>
+          </div>
+        </div>
+        <div class="event-card cs-event add-more">
+          <div class="ev-icon">🔜</div>
+          <div class="ev-info">
+            <h4>More Sessions</h4>
+            <p>Being announced soon</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section light-section" id="reviews">
+    <div class="section-inner">
+      <div class="section-tag">Success Stories</div>
+      <h2 class="section-title">What Our <span class="accent">Students Say</span></h2>
+      <p class="section-sub">Testimonials from past participants will be added after 25th April 2026.</p>
+      <div class="reviews-carousel">
+        <div class="review-card cs-review">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"Student testimonials and success stories will be visible here after the workshop launch. We're collecting incredible feedback already!"</p>
+          <div class="reviewer"><div class="reviewer-avatar"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><div><p class="rev-name">Coming Soon</p><p class="rev-role">Workshop Graduate</p></div></div>
+        </div>
+        <div class="review-card cs-review">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"Real results from real students. Check back after 5th April to read how this workshop changed their careers and income trajectories."</p>
+          <div class="reviewer"><div class="reviewer-avatar"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><div><p class="rev-name">Coming Soon</p><p class="rev-role">AI Freelancer</p></div></div>
+        </div>
+        <div class="review-card cs-review">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">"Transformational experience. Our participants consistently rate this as the most impactful AI learning session they've attended."</p>
+          <div class="reviewer"><div class="reviewer-avatar"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div><div><p class="rev-name">Coming Soon</p><p class="rev-role">Product Developer</p></div></div>
+        </div>
+      </div>
+      <div class="carousel-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- AMBASSADOR -->
+  <section class="section dark-section" id="ambassador">
+    <div class="section-inner ambassador-inner">
+      <div class="section-tag light">Refer & Earn</div>
+      <h2 class="section-title white">Become an <span class="accent">Ambassador</span></h2>
+      <p class="section-sub light">Full ambassador & referral program launches on 25th April 2026.</p>
+      <div class="ambassador-steps">
+        <div class="ambs-step"><div class="ambs-icon">🔗</div><h4>Get Your Link</h4><p>Coming Soon</p></div>
+        <div class="ambs-arrow">→</div>
+        <div class="ambs-step"><div class="ambs-icon">📢</div><h4>Share & Invite</h4><p>Coming Soon</p></div>
+        <div class="ambs-arrow">→</div>
+        <div class="ambs-step"><div class="ambs-icon">💰</div><h4>Earn Rewards</h4><p>Coming Soon</p></div>
+      </div>
+      <div class="referral-box">
+        <input type="text" class="referral-input" placeholder="Your Referral ID — Coming Soon" disabled />
+        <button class="referral-btn" disabled>Coming Soon</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM CTA -->
+  <section class="cta-section">
+    <div class="cta-inner">
+      <h2>Don't Miss Your Spot on <span class="accent">25th April 2026</span></h2>
+      <p>Register your interest now and get first-mover access when seats open.</p>
+      <form class="cta-form" onsubmit="handleCTA(event)">
+        <input type="email" id="ctaEmail" class="cta-input" placeholder="Enter your email" required />
+        <button type="submit" class="cta-btn" id="ctaBtn">Get Early Access →</button>
+      </form>
+      <p id="ctaSuccess" class="cta-success"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER TICKER -->
+  <div class="ticker-wrap ticker-dark">
+    <div class="ticker-track">
+      <span>🎓 Learn AI on 25th April 2026 &nbsp;·&nbsp;</span>
+      <span>💡 Build Real Products &nbsp;·&nbsp;</span>
+      <span>🤝 Join 1000+ Students &nbsp;·&nbsp;</span>
+      <span>⚡ Live Workshop &nbsp;·&nbsp;</span>
+      <span>🏆 Get Certified &nbsp;·&nbsp;</span>
+      <span>🌐 CogniPie AI Studio &nbsp;·&nbsp;</span>
+      <span>🎓 Learn AI on 25th April 2026 &nbsp;·&nbsp;</span>
+      <span>💡 Build Real Products &nbsp;·&nbsp;</span>
+      <span>🤝 Join 1000+ Students &nbsp;·&nbsp;</span>
+      <span>⚡ Live Workshop &nbsp;·&nbsp;</span>
+      <span>🏆 Get Certified &nbsp;·&nbsp;</span>
+      <span>🌐 CogniPie AI Studio &nbsp;·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo">CogniPie</span>
+        <p class="footer-tagline">AI Studio · Technical Workshops · Real Skills</p>
+        <div class="footer-socials">
+          <a href="https://github.com/nehacode17/workshop-cognpie" target="_blank" rel="noopener" class="fsocial" aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+          </a>
+          <a href="#" class="fsocial" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="fsocial" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <a href="#instructors">Instructors</a>
+        <a href="#workshop">Workshop</a>
+        <a href="#past-events">Past Events</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#ambassador">Ambassador</a>
+      </div>
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p>📧 hello@cognipie.in</p>
+        <p>📅 Live on 25th April 2026</p>
+        <p>🌐 cognipie.in</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CogniPie AI Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
